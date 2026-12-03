@@ -26,6 +26,7 @@ sketchybar --bar position=top \
   shadow=off \
   padding_left=12 \
   padding_right=40 \
+  topmost=window \
   display=main
 
 # ── Valeurs par défaut des items ────────────────────────────
