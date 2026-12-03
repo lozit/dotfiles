@@ -354,8 +354,9 @@ Tous les raccourcis : [lazyvim.org/keymaps](https://www.lazyvim.org/keymaps)
 | **btop** | `common/btop` | Config d'Omarchy, touches vim |
 | **topgrade** | `common/topgrade` | Sans images Docker ni mises à jour macOS |
 | **Ghostty** | `macos/ghostty` | Pas de commentaire en fin de ligne dans ce fichier |
-| **Tinycast** | — | Lanceur, presse-papiers, snippets et placement des fenêtres (remplace Raycast). Réglages dans `~/Library/Preferences/com.tinycast.app.plist` : non versionnés, à exporter depuis *Settings → Backup* |
+| **Tinycast** | — | Lanceur, presse-papiers et snippets (remplace Raycast) ; sa gestion des fenêtres est désactivée au profit de Rectangle. Réglages dans `~/Library/Preferences/com.abueammar.tinycast.plist` : non versionnés, à exporter depuis *Settings → Backup* |
 | **SketchyBar** | `macos/sketchybar` | Prochain rendez-vous (binaire Swift compilé par `install.sh`), CPU, RAM, réseau, volume, batterie, heure |
+| **Rectangle** | `scripts/macos-defaults.sh` | Placement des fenêtres (`Ctrl+Option+flèches`, `Ctrl+Option+Entrée`…), avec une marge de 32 px en haut pour ne pas recouvrir SketchyBar |
 | **Typora** | `macos/typora` | Texte en iA Writer Duo, code en JetBrains Mono |
 | **Obsidian** | — | Police réglée à la main, par coffre : *Apparence → Police* |
 

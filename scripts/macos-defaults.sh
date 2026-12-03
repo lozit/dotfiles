@@ -26,6 +26,17 @@ defaults write NSGlobalDomain NSAutomaticWindowAnimationsEnabled -bool false # p
 defaults write NSGlobalDomain NSWindowShouldDragOnGesture -bool true         # Ctrl+Cmd+glisser déplace une fenêtre
 defaults write NSGlobalDomain _HIHideMenuBar -bool true                      # barre des menus masquée (SketchyBar)
 
+echo "→ Rectangle"
+# Window placement (Ctrl+Option shortcuts). The 32 px top gap keeps maximized
+# windows below SketchyBar: with the menu bar hidden, only the notch of the
+# built-in display reserved that strip, an external display reserves nothing
+defaults write com.knollsoft.Rectangle alternateDefaultShortcuts -bool true # Rectangle shortcuts, not Spectacle's
+defaults write com.knollsoft.Rectangle screenEdgeGapTop -int 32
+defaults write com.knollsoft.Rectangle launchOnLogin -bool true
+# Double-clicking a title bar maximizes through Rectangle (keeps the gap)
+defaults write com.knollsoft.Rectangle doubleClickTitleBar -int 3
+defaults write NSGlobalDomain AppleActionOnDoubleClick -string "None"
+
 echo "→ Finder"
 defaults write NSGlobalDomain AppleShowAllExtensions -bool true     # extensions toujours visibles
 defaults write com.apple.finder ShowPathbar -bool true              # barre de chemin

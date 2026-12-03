@@ -1,6 +1,6 @@
 # Tinycast — sauvegarde des réglages
 
-Tinycast est une app native : ses réglages vivent dans `~/Library/Preferences/com.tinycast.app.plist`
+Tinycast est une app native : ses réglages vivent dans `~/Library/Preferences/com.abueammar.tinycast.plist`
 (binaire, mêlé à de l'état interne) et l'historique du presse-papiers dans une base SQLite.
 Rien de tout ça ne se versionne avec Stow — d'où ce dossier, qui n'est **pas** un paquet Stow.
 
@@ -32,9 +32,7 @@ Tinycast → Settings → Backup → Export, puis enregistrer le fichier `.tinyc
 | (réglé dans Settings → General) | Ouvrir la palette |
 | `Tab` dans la palette | Basculer Apps / Presse-papiers |
 | `Ctrl+Option+V` | Historique du presse-papiers |
-| `Ctrl+Option+flèches` | Moitiés d'écran |
-| `Ctrl+Option+U/I/J/K` | Quarts d'écran |
-| `Ctrl+Option+Entrée` | Plein écran |
-| `Ctrl+Option+C` | Centrer |
+
+La gestion des fenêtres de Tinycast est désactivée (*Settings → Window Management*) : Rectangle s'en charge, avec les mêmes raccourcis `Ctrl+Option` (voir `scripts/macos-defaults.sh`).
 
 Les espaces sont les Spaces natifs de macOS (`Ctrl+1…9`, à activer dans *Réglages → Clavier → Raccourcis → Mission Control*).
