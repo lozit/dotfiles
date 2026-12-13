@@ -32,6 +32,8 @@ echo "→ Rectangle"
 # built-in display reserved that strip, an external display reserves nothing
 defaults write com.knollsoft.Rectangle alternateDefaultShortcuts -bool true # Rectangle shortcuts, not Spectacle's
 defaults write com.knollsoft.Rectangle screenEdgeGapTop -int 32
+# No gap on the built-in display: its notch strip already keeps windows below the bar
+defaults write com.knollsoft.Rectangle screenEdgeGapTopNotch -int 0
 defaults write com.knollsoft.Rectangle launchOnLogin -bool true
 # Double-clicking a title bar maximizes through Rectangle (keeps the gap)
 defaults write com.knollsoft.Rectangle doubleClickTitleBar -int 3
