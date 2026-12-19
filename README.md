@@ -62,7 +62,7 @@ printf '[user]\n\temail = moi@exemple.fr\n' > ~/.gitconfig.local
 ./scripts/macos-defaults.sh     # réglages Finder, Dock, clavier… (relire le script avant)
 ```
 
-**Configuration Claude Code :** elle ne vient pas de ce dépôt, mais d'un dépôt privé séparé, cloné dans `~/dotfiles-claude`. `~/.claude/CLAUDE.md` et `~/.claude/RTK.md` sont des liens vers `~/dotfiles-claude/claude/`. Mise à jour : `git -C ~/dotfiles-claude pull`. Ne pas lancer son `bootstrap.sh` sur le Mac : il est prévu pour la devbox.
+**Configuration Claude Code :** elle ne vient pas de ce dépôt, mais d'un dépôt privé séparé, cloné dans `~/dotfiles-claude`. `~/.claude/CLAUDE.md` et `~/.claude/RTK.md` sont des liens vers `~/dotfiles-claude/claude/`. Le hook Git `commit-msg`, qui retire les mentions d'IA des messages de commit, est aussi un lien : `commit-msg` dans le dossier `git config --global core.hooksPath` (celui de ggshield, à côté de son `pre-commit`) pointe vers `~/dotfiles-claude/git/commit-msg`. Mise à jour : `git -C ~/dotfiles-claude pull`. Ne pas lancer son `bootstrap.sh` sur le Mac : il est prévu pour la devbox.
 
 **Omarchy :** installer les paquets avec `pacman`, puis `./install.sh`. Ne pas changer le shell avec `chsh` : ajouter `command = /usr/bin/zsh` dans la config du terminal.
 
